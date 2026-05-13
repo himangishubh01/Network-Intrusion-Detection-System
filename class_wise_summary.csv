@@ -1,0 +1,8 @@
+Class,Total_Samples,Correct_Predictions,Incorrect_Predictions,Accuracy_%
+BENIGN,2851,2839,12,99.58
+Bot,285,281,4,98.6
+BruteForce,445,445,0,100.0
+DoS,2521,2520,1,99.96
+Infiltration,2,0,2,0.0
+PortScan,1236,1235,1,99.92
+WebAttack,329,326,3,99.09
